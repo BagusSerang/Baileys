@@ -25,3 +25,12 @@ jobs:
 
       - name: Build project
         run: pnpm build
+
+      - name: Upload build output
+        uses: actions/upload-artifact@v4
+        with:
+          name: baileys-build
+          path: |
+            packages/**/lib/
+            packages/baileys/WAProto/
+          if-no-files-found: error
