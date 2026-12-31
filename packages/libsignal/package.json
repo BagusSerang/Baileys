@@ -1,5 +1,5 @@
 {
-	"name": "libsignal",
+	"name": "@bagusserang/libsignal",
 	"version": "7.0.1",
 	"description": "Signal Protocol sessions and sender keys for Node.js, built on the Baileys Rust/WebAssembly core.",
 	"license": "MIT",
@@ -82,7 +82,7 @@
 		"prepublishOnly": "pnpm run build"
 	},
 	"dependencies": {
-		"baileys-core": "workspace:^"
+		"baileys-core": "npm:@bagusserang/baileys-core@0.6.2",
 	},
 	"devDependencies": {
 		"@jest/globals": "^30.5.2",
