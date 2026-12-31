@@ -59,17 +59,16 @@
   "@bagusserang/baileys": "^7.3.1",
   "node-datachannel": ">=0.33.6"
 },
-	"peerDependenciesMeta": {
-		"node-datachannel": {
-			"optional": true
-		}
-	},
-	"devDependencies": {
-		"@types/node": "^22.0.0",
-		"@types/ws": "8.18.1",
-		"@bagusserang/baileys": "npm:@bagusserang/baileys@7.3.1",
-		"node-datachannel": "0.33.6",
-		"tsx": "^4.20.0",
-		"typescript": "^5.9.0"
-	}
+"peerDependenciesMeta": {
+  "node-datachannel": {
+    "optional": true
+  }
+},
+"devDependencies": {
+  "@types/node": "^22.0.0",
+  "@types/ws": "8.18.1",
+  "baileys": "npm:@bagusserang/baileys@7.3.1",
+  "node-datachannel": "0.33.6",
+  "tsx": "^4.20.0",
+  "typescript": "^5.9.0"
 }
