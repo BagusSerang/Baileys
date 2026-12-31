@@ -82,8 +82,8 @@
 		"prepublishOnly": "pnpm run build"
 	},
 	"dependencies": {
-		"baileys-core": "npm:@bagusserang/baileys-core@0.6.2",
-	},
+    "baileys-core": "npm:@bagusserang/baileys-core@0.6.2"
+},
 	"devDependencies": {
 		"@jest/globals": "^30.5.2",
 		"@types/jest": "^30.0.0",
