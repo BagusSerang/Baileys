@@ -1,5 +1,5 @@
 {
-  "name": "baileys",
+  "name": "@bagusserang/baileys",
   "type": "module",
   "version": "7.3.1",
   "description": "TypeScript library for the WhatsApp Web API, actively maintained by WhiskeySockets. Docs: https://baileys.wiki",
