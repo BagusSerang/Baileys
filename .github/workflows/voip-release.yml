@@ -109,8 +109,8 @@ jobs:
             exit 1
           fi
 
-      # Trusted publishing: npm authenticates this workflow through GitHub OIDC
-      # (id-token: write), so no token is used. The trusted publisher on
-      # npmjs.com is set to this file.
+      # Publish using the npm token for the initial release.
       - name: Publish to npm
-        run: npm publish "$RUNNER_TEMP"/pack/*.tgz --access public --provenance --ignore-scripts
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish "$RUNNER_TEMP"/pack/*.tgz --access public --ignore-scripts
